@@ -1,14 +1,12 @@
-# Tejal Patwari — portfolio
+# Tejal Patwari, PhD: portfolio
 
-A static portfolio for science communication and content marketing, published through GitHub Pages.
+A static portfolio for science communication and marketing, published with GitHub Pages at https://tpatwari.github.io.
 
 ## Pages
-- `index.html`: selected work, communication approach, short biography, and contact.
-- `hsspa-newsletter.html`: newsletter case study and existing published sample.
-- `west-communications.html`: organizational and personal communications case study.
-- `scientific-writing.html`: co-authored publications and research communication.
-- `assets/portfolio.css`: responsive styling.
+- `index.html`: About me.
+- `publications.html`: Published articles.
+- `writing-samples.html`: Writing samples (HSSPA monthly newsletter, WEST newsletter and LinkedIn posts).
+- `hsspa-newsletter.html`, `west-communications.html`, `scientific-writing.html`: old addresses that forward to the new pages.
+- `site.css`: all styling. No web fonts, no scripts and no tracking.
 
-No build or package installation is required. Preview locally with `python3 -m http.server 8765` and open `http://localhost:8765`.
-
-The existing newsletter and LinkedIn images are preserved. Publication links lead to original sources. Audience size and team event figures are not presented as conversion or growth results. Update case studies when new samples or verified outcomes are available.
+No build step is needed. The empty `.nojekyll` file tells GitHub Pages to serve the files exactly as they are.
