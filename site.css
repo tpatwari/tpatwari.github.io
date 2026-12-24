@@ -140,3 +140,4 @@ cite{font-style:italic}
 .slide-fig img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 3px 14px #40565322}
 .slide-fig figcaption{margin-top:.6rem;font-size:.9rem;color:var(--text)}
 .post.span{grid-column:1/-1}
+.format{font:650 .78rem/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--text);margin-bottom:.35rem}
