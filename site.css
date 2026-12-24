@@ -134,3 +134,9 @@ cite{font-style:italic}
   .main{margin-left:0}
   .pubs li,.post{break-inside:avoid}
 }
+.subblock{margin-top:2rem}
+.subblock h3{margin-bottom:.45rem}
+.slide-fig{margin:1rem 0 0}
+.slide-fig img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 3px 14px #40565322}
+.slide-fig figcaption{margin-top:.6rem;font-size:.9rem;color:var(--text)}
+.post.span{grid-column:1/-1}
